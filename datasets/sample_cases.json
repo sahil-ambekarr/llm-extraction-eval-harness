@@ -1,0 +1,63 @@
+[
+  {
+    "case_id": "CASE-001",
+    "raw_text": "Document ID: CASE-001 | Vendor: Northwind Supply Co. | Priority: high | Items: 25 pcs NW-104 (CAT6 Shielded Patch Cable 2m) @ $8.50 each; 2 pcs NW-208 (24-Port Gigabit Rack Switch) @ $185.00 each.",
+    "expected": {
+      "document_id": "CASE-001",
+      "vendor_name": "Northwind Supply Co.",
+      "priority": "high",
+      "items": [
+        {
+          "sku": "NW-104",
+          "description": "CAT6 Shielded Patch Cable 2m",
+          "quantity": 25,
+          "unit": "pcs",
+          "unit_price": 8.5
+        },
+        {
+          "sku": "NW-208",
+          "description": "24-Port Gigabit Rack Switch",
+          "quantity": 2,
+          "unit": "pcs",
+          "unit_price": 185.0
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "CASE-002",
+    "raw_text": "Order CASE-002 from Contoso Industrial (priority: medium). Need 50 pcs of SKU CI-440 DIN Rail Terminal Block at $2.25/pc.",
+    "expected": {
+      "document_id": "CASE-002",
+      "vendor_name": "Contoso Industrial",
+      "priority": "medium",
+      "items": [
+        {
+          "sku": "CI-440",
+          "description": "DIN Rail Terminal Block",
+          "quantity": 50,
+          "unit": "pcs",
+          "unit_price": 2.25
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "CASE-003",
+    "raw_text": "Requisition CASE-003 | Supplier: Fabrikam Logistics | Priority: high | Line 1: 10 rolls FL-900 Barcode Thermal Label Roll at $14.00/roll.",
+    "expected": {
+      "document_id": "CASE-003",
+      "vendor_name": "Fabrikam Logistics",
+      "priority": "high",
+      "items": [
+        {
+          "sku": "FL-900",
+          "description": "Barcode Thermal Label Roll",
+          "quantity": 10,
+          "unit": "rolls",
+          "unit_price": 14.0
+        }
+      ]
+    }
+  }
+]
